@@ -4,6 +4,9 @@ cd "$(git rev-parse --show-toplevel)"
 git rev-parse HEAD
 cat lean-toolchain
 lean --version
+if [ ! -f lake-manifest.json ]; then
+  lake update
+fi
 lake exe cache get
 mkdir -p audit-logs
 for f in lean/MCore/OpenMath/BealQ10*.lean; do
