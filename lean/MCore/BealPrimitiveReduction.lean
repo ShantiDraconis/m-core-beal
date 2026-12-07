@@ -37,6 +37,21 @@ theorem primitive_ac (d : BealData) (h : BealCounterexample d)
   intro hc
   exact h ⟨p, localPrime_of_natPrime hp, ha, prime_two_bases_ac d hp ha hc, hc⟩
 
+theorem prime_two_bases_bc (d : BealData) {p : Nat}
+    (hp : Nat.Prime p) (hb : p ∣ d.b) (hc : p ∣ d.c) :
+    p ∣ d.a := by
+  have hsum : p ∣ d.b ^ d.y + d.a ^ d.x := by
+    rw [Nat.add_comm, d.equation]
+    exact dvd_pow hc (by omega)
+  exact hp.dvd_of_dvd_pow ((Nat.dvd_add_iff_right (dvd_pow hb (by omega))).mpr hsum)
+
+theorem primitive_bc (d : BealData) (h : BealCounterexample d)
+    {p : Nat} (hp : Nat.Prime p) (hb : p ∣ d.b) :
+    ¬ p ∣ d.c := by
+  intro hc
+  exact h ⟨p, localPrime_of_natPrime hp, prime_two_bases_bc d hp hb hc, hb, hc⟩
+
+#print axioms MCore.primitive_bc
 #print axioms MCore.primitive_ab
 #print axioms MCore.primitive_ac
 
