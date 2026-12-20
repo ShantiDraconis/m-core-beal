@@ -6,6 +6,8 @@ private theorem pow_mul_outer (a k r : Nat) :
     (a ^ k) ^ r = a ^ (k * r) := by
   exact (Nat.pow_mul a k r).symm
 
+/-- Forgetful arithmetic candidate. It is not a primitive exclusion domain.
+Use PrimitiveReducedCandidate for every terminal obligation. -/
 structure ReducedCandidate where
   a : Nat
   b : Nat
@@ -212,6 +214,8 @@ theorem reduced_signature_seven_family
                 ⟨hxp, hyp, hzp, hxy, hxz, hyz⟩
               exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr hG)))))
 
+/-- Historical forgetful classification only; the primality gate must use
+    primitive_seven_family_preserving from BealQ10PrimitiveReduced. -/
 theorem primitive_seven_family
     (d : MCore.BealData)
     (hd : PrimitiveBealSolution d) :

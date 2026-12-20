@@ -13,27 +13,18 @@ theorem equalOddPrime_eliminated_external : EqualOddPrimeEliminated := by
   apply hne
   simpa [hx, hy, hz] using r.equation
 
-/-- Exact residual min-cut after FLT4 and full FLT eliminate the equal-exponent families. -/
-structure FiveMixedFamilyMinCut : Prop where
-  twoFourPrime : TwoFourPrimeEliminated
-  oneFourEqualPrimes : OneFourEqualPrimesEliminated
-  oneFourDistinctPrimes : OneFourDistinctPrimesEliminated
-  twoEqualOddPrimes : TwoEqualOddPrimesEliminated
-  threeDistinctOddPrimes : ThreeDistinctOddPrimesEliminated
+/-- Both diagonal witnesses, if these external imports build and audit cleanly. -/
+theorem diagonalFamilyMinCut_external : DiagonalFamilyMinCut :=
+  ⟨allFour_eliminated_mathlib, equalOddPrime_eliminated_external⟩
 
-def FiveMixedFamilyMinCut.toSix (K : FiveMixedFamilyMinCut) : SixFamilyMinCut where
-  equalOddPrime := equalOddPrime_eliminated_external
-  twoFourPrime := K.twoFourPrime
-  oneFourEqualPrimes := K.oneFourEqualPrimes
-  oneFourDistinctPrimes := K.oneFourDistinctPrimes
-  twoEqualOddPrimes := K.twoEqualOddPrimes
-  threeDistinctOddPrimes := K.threeDistinctOddPrimes
+def FiveMixedFamilyMinCut.toSix (K : FiveMixedFamilyMinCut) : SixFamilyMinCut :=
+  K.toSixWithDiagonal diagonalFamilyMinCut_external
 
-theorem fiveMixedFamilyMinCut_closes_Q10
-    (K : FiveMixedFamilyMinCut) :
+theorem fiveMixedFamilyMinCut_closes_Q10 (K : FiveMixedFamilyMinCut) :
     MCore.OpenMath.BealProbe.MaterialPrimitiveExclusion :=
-  sixFamilyMinCut_closes_Q10 K.toSix
+  fiveMixedFamilyMinCut_closes_Q10_with_diagonal diagonalFamilyMinCut_external K
 
+#print axioms MCore.OpenMath.BealQ10.diagonalFamilyMinCut_external
 #print axioms MCore.OpenMath.BealQ10.equalOddPrime_eliminated_external
 #print axioms MCore.OpenMath.BealQ10.fiveMixedFamilyMinCut_closes_Q10
 

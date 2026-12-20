@@ -1,0 +1,281 @@
+REPLAY_MODULE MCore.BealSpecification 6f880a8c71b13e46cfd2783a8d236ec03818ab7f379d0246dd2e5dfdfaf3a80a
+
+REPLAY_MODULE MCore.BackwardAudit.WithoutOracle 4de44bfaf367d267ea20a4135736b41a6014fb5a2a62bfb23221d3b4f544b93d
+'MCore.BackwardAudit.witness_contract_closes_beal' does not depend on any axioms
+'MCore.BackwardAudit.beal_without_oracle_still_open' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.P02RejectionBealInvariantProbe 1fa41bfd33f1b5d2024d84a05ead642ac0a2edc4a432fb0edd0c3e4b065e9217
+
+REPLAY_MODULE MCore.OpenMath.BealQ10PrimitiveExclusion ed80a13190c2b447f0fc0a7d30cb9fce1b3df7176f8b942e8765884d4ad930dc
+lean/MCore/OpenMath/BealQ10PrimitiveExclusion.lean:74:4: warning: Variable name `R` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _R
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+REPLAY_MODULE MCore.OpenMath.BealQ10Parity 8cce263946c6019b4c20fb2199f12c37d5601b1149765995c636c67c983762f5
+'MCore.OpenMath.BealQ10.primitive_exactlyOneEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.Signature b295056afe7d8b4832377e0cbc67ceede72688c344705474d3803dba5a0d15ad
+
+REPLAY_MODULE MCore.Boundary e2a3396e0236c51b66163fb5bb7c21bc92a0dd629688082668d1089a8bfe591a
+
+REPLAY_MODULE MCore.K0 487e36e32fd0b0838b64f3d491e32f369a094308eb3730d031019102ad1263b4
+
+REPLAY_MODULE MCore.K1 f943d2541202fd0eecd99ae2539ca70ddbd59a9fd8438c2ed81046aa7e2441fb
+
+REPLAY_MODULE MCore.K2 3f1a0e012517f9e673b49f4c422b992ba480adfe768f7c36314a80a3bc753343
+
+REPLAY_MODULE MCore.K3 dfdcfbafe415cd62707f5eaff511aa18c1725d6374d433fc5696c20cb8c58b1f
+
+REPLAY_MODULE MCore.K4 c37128beda714ef4e9336461a9bde0a194f3b1b1557c97c030b3aba594190533
+
+REPLAY_MODULE MCore.K5 ec71bf2b5c20db2979c4b596a3210280a0dffa0f919e8ae47eb0c6285e85edf9
+lean/MCore/K5.lean:6:0: warning: Definition `k5_firewall` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+
+REPLAY_MODULE MCore.K6 9c4512319152a050c3396d673e6d97baefda358fb71cf2c3138d0a9d4d1c3d0e
+
+REPLAY_MODULE MCore.K7 0238d3ccaf8586df995d581e1b5528e362248b3cf570ce215cf9c7e5b5f3995e
+lean/MCore/K7.lean:27:0: warning: Definition `certifyBeal` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+
+REPLAY_MODULE MCore.K8 b54676410879afbd8896e8196df63cd511c29973229010596e362e3bdecbf4cd
+
+REPLAY_MODULE MCore.GCDSignature 3b763f780c5bbdd68b01acb1d233732448d38dfccda92339202b670a3dbcf0c7
+
+REPLAY_MODULE MCore.K9.Core.Arith 8b5e0a520afdec6b8a57e302ae16bac0ed24e874e8e775fb327cd7445abfac03
+
+REPLAY_MODULE MCore.K9 959c7c05f5c913be70bfc2ac6cc09c768f46b02dc9a82cec214363a7249b0975
+
+REPLAY_MODULE MCore.K10 53437ddea05e8fe41c63ebccba8211036998cab7b7ad3bb2bbb28b540ddc7f0c
+
+REPLAY_MODULE MCore.OpenMath.BealQ10ExponentReduction 8a2cc75737c9b5204380c8a8b270dd60641daaed149c3b546c4b98dd63c3463e
+'MCore.OpenMath.BealQ10.exponent_reduction' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.primitive_exponents_reduce' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10SevenFamilies 63b2598e92f5656454d477073f60f2847d9b87fa2f6b0ffed706c41b977b0247
+'MCore.OpenMath.BealQ10.primitive_to_reduced' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.reduced_signature_seven_family' does not depend on any axioms
+'MCore.OpenMath.BealQ10.primitive_seven_family' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.V012 7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188
+'MCore.T0_beal_to_v0' depends on axioms: [propext, Quot.sound]
+'MCore.T1_v0_to_beal' depends on axioms: [propext, Quot.sound]
+'MCore.T2_v2_collision' depends on axioms: [propext, Quot.sound]
+'MCore.T3_v0_iff_raw' does not depend on any axioms
+'MCore.T4_from_T3' does not depend on any axioms
+'MCore.T3_closes_beal' depends on axioms: [propext, Quot.sound]
+'MCore.T5_commonDivisor_exists_stable' depends on axioms: [propext, Quot.sound]
+'MCore.T5_T4_to_T3' depends on axioms: [propext, Quot.sound]
+'MCore.T5_T3_iff_T4' depends on axioms: [propext, Quot.sound]
+'MCore.T6_T4_iff_no_primitive' does not depend on any axioms
+'MCore.T6_beal_iff_frontier' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.T7 db8ce8fcc174871673448c6cedfdde4660e1ca7b7c19d5ebcc36221843482062
+'MCore.T7_exponent_reduction' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.T8 8f773d2d3b81c4380559dfeaea65d017445cb1c9a6db37ffa4a42ebba6caf2ce
+'MCore.T8_powered_primitive' depends on axioms: [propext, Quot.sound]
+'MCore.T8_transport_reduces_to_reflection' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.T9 201cd28cf4ac3be419308bdc54a6266879494ad57be8247e01f1d83d824a86c9
+lean/MCore/T9.lean:27:37: warning: Try `simp at hm` instead of `simpa using hm`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MCore.T9_euclidKernel_proved' depends on axioms: [propext, Quot.sound]
+'MCore.T9_primePowerReflection_proved' depends on axioms: [propext, Quot.sound]
+'MCore.T9_powered_primitive_unconditional' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.T10 7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23
+'MCore.T10_pow_add' depends on axioms: [propext]
+'MCore.T10_pow_mul_outer' depends on axioms: [propext]
+'MCore.T10_candidate_to_reduced' depends on axioms: [propext, Quot.sound]
+'MCore.T10_candidate_iff_reduced' depends on axioms: [propext, Quot.sound]
+'MCore.T10_beal_iff_reduced_frontier' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.T11 61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81
+lean/MCore/T11.lean:18:60: warning: This simp argument is unused:
+  Nat.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.pow_succ, hak, Nat.mul_assoc, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MCore/T11.lean:32:31: warning: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/MCore/T11.lean:53:18: warning: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/MCore/T11.lean:79:5: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'MCore.T11_dvd_pow_of_dvd' depends on axioms: [propext]
+'MCore.T11_ab_pair_forces_common' depends on axioms: [propext, Quot.sound]
+'MCore.T11_ac_pair_forces_common' depends on axioms: [propext, Quot.sound]
+'MCore.T11_bc_pair_forces_common' depends on axioms: [propext, Quot.sound]
+'MCore.T11_pairwise_of_primitive_equation' depends on axioms: [propext, Quot.sound]
+'MCore.T11_candidate_iff_pairwise' depends on axioms: [propext, Quot.sound]
+'MCore.T11_beal_iff_pairwise_frontier' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10PrimitiveReduced 551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633
+'MCore.OpenMath.BealQ10.primitiveReduced_pairwise' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.primitiveReduced_powered_pairwise' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.primitive_seven_family_preserving' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.primitive_no_common' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.powered_no_common' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.primitive_to_primitiveReduced' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10PrimitiveFamilyCut 5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92
+lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean:78:0: warning: Definition `FiveMixedFamilyMinCut.toSixWithDiagonal` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'MCore.OpenMath.BealQ10.SixFamilyMinCut.eliminates_seven_with_diagonal' does not depend on any axioms
+'MCore.OpenMath.BealQ10.sixFamilyMinCut_closes_Q10_with_diagonal' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.fiveMixedFamilyMinCut_closes_Q10_with_diagonal' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.primitiveReduced_impossible_of_beal' does not depend on any axioms
+'MCore.OpenMath.BealQ10.diagonalFamilyMinCut_of_beal' does not depend on any axioms
+'MCore.OpenMath.BealQ10.fiveMixedFamilyMinCut_of_beal' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10FinalMixedLeaf 331e29c1d5bb71d075509b25596d7a48f0dcf4d798759888ecf3106b46e04425
+'MCore.OpenMath.BealQ10.finalMixedExclusion_closes_Q10' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.finalMixedProducer_closes_Q10' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10FinalRoot 81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a
+'MCore.OpenMath.BealQ10.beal_to_finalRoot' does not depend on any axioms
+'MCore.OpenMath.BealQ10.finalRoot_iff_beal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.OpenMath.BealQ10.externalBealCommonDivisor_iff_beal' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.externalBealCommonDivisor_to_finalRoot' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.materialPrimitiveExclusion_closes_beal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MCore.OpenMath.BealQ10.finalRoot_closes_beal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.OpenMath.BealQ10.globalExternalRoot_closes_beal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10SortedSignatureBridge 4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7
+'MCore.OpenMath.BealQ10.beal_to_sortedPowerExclude' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.beal_to_sortedSignatureMinCut' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.sortedSignatureMinCut_iff_finalRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.OpenMath.BealQ10.primitiveReduced_powerSum' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.sortedSignatureMinCut_eliminates_sorted' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.sortedSignatureMinCut_eliminates_candidate' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.sortedSignatureMinCut_to_finalRoot' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.sortedSignatureMinCut_to_beal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10PrimitiveRegression afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd
+'MCore.OpenMath.BealQ10.Audit.twoFourPrimeNotEliminated' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.oneFourEqualPrimesNotEliminated' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.oneFourDistinctPrimesNotEliminated' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.twoEqualOddPrimesNotEliminated' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.threeDistinctOddPrimesNotEliminated' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.twoFourPrimeRejectedByPrimitivity' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.oneFourEqualPrimesRejectedByPrimitivity' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.oneFourDistinctPrimesRejectedByPrimitivity' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.twoEqualOddPrimesRejectedByPrimitivity' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.Audit.threeDistinctOddPrimesRejectedByPrimitivity' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10TerminalFixedPoint 9cec6d77755a3ff5980896ba15090a209a4252cf51797ec3fe90b8a324f9d9c9
+'MCore.OpenMath.BealQ10.terminal_signature_fixed_point' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminal_global_fixed_point' does not depend on any axioms
+'MCore.OpenMath.BealQ10.normalizeTerminal_idempotent' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminalTruncationCertificate' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10EndpointGapFixedPoint 68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb
+'MCore.OpenMath.BealQ10.terminal_gap_eq_final_root' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminal_gap_eq_terminal_signature' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminal_gap_eq_global_external' does not depend on any axioms
+'MCore.OpenMath.BealQ10.reopenTerminal_no_new_information' does not depend on any axioms
+'MCore.OpenMath.BealQ10.endpointGapFixedPointCertificate' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10TerminalOrbit 6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937
+'MCore.OpenMath.BealQ10.reopenStep_idempotent' does not depend on any axioms
+'MCore.OpenMath.BealQ10.reopenIter_succ_terminal' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.terminal_meets_reverse' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminal_orbit_collapses' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminalOrbitCertificate' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10TerminalInhabitantBehavior f68d6e389dfc7fd4811a440a597d959da942b0af8d54fbf97bdb6e0d4ef9481d
+'MCore.OpenMath.BealQ10.terminalInhabitantBehavior' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.terminalInhabitantBehavior_minimal' depends on axioms: [propext, Quot.sound]
+'MCore.OpenMath.BealQ10.inhabitantBehavior_of_orbit' depends on axioms: [propext, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10TerminalCycle e01a60e45fba6a5d0b803c2fa6baf989851748cb7c52fa33704793a4739a5fbb
+'MCore.OpenMath.BealQ10.terminal_cycle' does not depend on any axioms
+'MCore.OpenMath.BealQ10.cycle_inhabited_iff_endpoint' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminalCycleClosed' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10Core012Dynamics 4036739cdeda426c2e8e457d4e6e28aa3c6a01205f907651c1e29aaaf18f8deb
+'MCore.OpenMath.BealQ10.core012Certificate' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10PairNormalization 107c9622713219f7118a125622bfce3b833fd332962dce607cad2182861a6d80
+'MCore.OpenMath.BealQ10.pairNormalizationCertificate' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10FinalPolarity f95a2466ac72c66b2faed83253ca6b6ec1f304eb6c9ae82fbd3cc6f94ce3f84c
+'MCore.OpenMath.BealQ10.openMath_iff_closedMath' does not depend on any axioms
+'MCore.OpenMath.BealQ10.not_endpoint_iff_not_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.OpenMath.BealQ10.not_closedMath_iff_notOpenMath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.OpenMath.BealQ10.finalPolarityCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.OpenMath.BealQ10FinalReflexivity 0a2926969a40882968126f6f4c1d327bc0fd90b230a54c5173d7ec065ef420ec
+'MCore.OpenMath.BealQ10.not_openMath_ne_self' does not depend on any axioms
+'MCore.OpenMath.BealQ10.not_closedMath_ne_self' does not depend on any axioms
+'MCore.OpenMath.BealQ10.finalReflexivityCertificate' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10TerminalClosureTransition 67f10d7405bc03c2a002c80cb20c6ae6eaa2a165e9ebf15cf13cdb773b3e0a0f
+'MCore.OpenMath.BealQ10.openMath_to_closedMath' does not depend on any axioms
+'MCore.OpenMath.BealQ10.closedMath_to_openMath' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminalClosureTransition' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminalClosureCertificate' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10RPAFiveView 9ab97e0428c5ed6b2b1dc7e64cb2048e1cc1153e1629fe832b9b25071fcaa13e
+'MCore.OpenMath.BealQ10.rpaFiveViewCertificate' does not depend on any axioms
+'MCore.OpenMath.BealQ10.rpaDualConfirmation_iff_endpoint' does not depend on any axioms
+'MCore.OpenMath.BealQ10.endpoint_to_rpaDualConfirmation' does not depend on any axioms
+'MCore.OpenMath.BealQ10.rpaDualConfirmation_to_endpoint' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10DualEndpointState 556fcc573f4ff98a096ecfa5497c3a9fc8223075d83904faff562b79a390d2fe
+lean/MCore/OpenMath/BealQ10DualEndpointState.lean:29:0: warning: Definition `openEndpoint_to_closedEndpoint` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+lean/MCore/OpenMath/BealQ10DualEndpointState.lean:34:0: warning: Definition `closedEndpoint_to_openEndpoint` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'MCore.OpenMath.BealQ10.endpoint_tags_distinct' does not depend on any axioms
+'MCore.OpenMath.BealQ10.dualEndpointState_iff_endpoint' does not depend on any axioms
+'MCore.OpenMath.BealQ10.rpaEndpointCertificate_of_endpoint' does not depend on any axioms
+'MCore.OpenMath.BealQ10.rpaEndpointCertificate_to_endpoint' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10EndpointLattice 27b3dda6668e9b550045295c8eada88b356f3882df510f60c24cfa6b3dda043e
+'MCore.OpenMath.BealQ10.endpointLatticeCertificate' depends on axioms: [propext]
+'MCore.OpenMath.BealQ10.fullMaterial_iff_endpoint' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10EndpointCube3 56ca72b798749013a9101f2ee4fb077e1bf7ba969b5a45c7d3c97d96e4db2c1b
+'MCore.OpenMath.BealQ10.endpointCube3Certificate' does not depend on any axioms
+'MCore.OpenMath.BealQ10.open_closed_order_distinct' does not depend on any axioms
+'MCore.OpenMath.BealQ10.triple_mixed_words_pairwise_examples' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.ForcingKernel 9c00cbeb658d519c116910060f88495787c1fa7125579f8a0c583f0b51c02508
+'MCore.OpenMath.Beal.close_from_first_real_open_math' does not depend on any axioms
+
+REPLAY_MODULE MCore.OpenMath.BealQ10StructuralAll b71d7fc0a83902e692a80ee613e7f0ce464a42a93dd2974c948315f6b5bf7991
+'MCore.OpenMath.BealQ10.structuralAllCertificate' depends on axioms: [propext]
+'MCore.OpenMath.BealQ10.endpointLatticeCertificate' depends on axioms: [propext]
+'MCore.OpenMath.BealQ10.endpointCube3Certificate' does not depend on any axioms
+'MCore.OpenMath.BealQ10.dualEndpointState_iff_endpoint' does not depend on any axioms
+'MCore.OpenMath.BealQ10.fullMaterial_iff_endpoint' does not depend on any axioms
+'MCore.OpenMath.BealQ10.terminalCycleClosed' does not depend on any axioms
+
+CORE_BUILD_PASS 50

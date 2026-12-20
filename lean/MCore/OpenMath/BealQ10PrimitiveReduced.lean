@@ -1,5 +1,6 @@
 import MCore.OpenMath.BealQ10SevenFamilies
 import MCore.K10
+import MCore.T11
 
 namespace MCore.OpenMath.BealQ10
 
@@ -129,6 +130,36 @@ theorem primitiveReduced_seven_family
     SevenFamilySplit r.x r.y r.z :=
   reduced_signature_seven_family r.x_reduced r.y_reduced r.z_reduced
 
+/-- The original September T11 pairwise argument applies to the actual reduced
+    candidate. This is an explicit condition, not an excluded nonprimitive sum. -/
+theorem primitiveReduced_pairwise (r : PrimitiveReducedCandidate) :
+    MCore.T11PairwisePrimitive r.a r.b r.c := by
+  exact MCore.T11_pairwise_of_primitive_equation
+    (Nat.lt_trans (by decide : 0 < 2) r.x_reduced.1)
+    (Nat.lt_trans (by decide : 0 < 2) r.y_reduced.1)
+    (Nat.lt_trans (by decide : 0 < 2) r.z_reduced.1)
+    r.equation r.no_common
+
+/-- Pairwise coprimality of the powered terms, as required by a primitive-sum
+    formulation. The proof retains the equation and no-common-divisor witness. -/
+theorem primitiveReduced_powered_pairwise (r : PrimitiveReducedCandidate) :
+    MCore.T11PairwisePrimitive (r.a ^ r.x) (r.b ^ r.y) (r.c ^ r.z) := by
+  have heq : (r.a ^ r.x) ^ 1 + (r.b ^ r.y) ^ 1 = (r.c ^ r.z) ^ 1 := by
+    simpa using r.equation
+  exact MCore.T11_pairwise_of_primitive_equation
+    (by decide : 0 < 1) (by decide : 0 < 1) (by decide : 0 < 1)
+    heq (powered_no_common r.no_common)
+
+/-- The primitive reduced witness is materially carried into the family split. -/
+theorem primitive_seven_family_preserving
+    (d : MCore.BealData) (hd : PrimitiveBealSolution d) :
+    ∃ r : PrimitiveReducedCandidate, SevenFamilySplit r.x r.y r.z := by
+  rcases primitive_to_primitiveReduced d hd with ⟨r⟩
+  exact ⟨r, primitiveReduced_seven_family r⟩
+
+#print axioms MCore.OpenMath.BealQ10.primitiveReduced_pairwise
+#print axioms MCore.OpenMath.BealQ10.primitiveReduced_powered_pairwise
+#print axioms MCore.OpenMath.BealQ10.primitive_seven_family_preserving
 #print axioms MCore.OpenMath.BealQ10.primitive_no_common
 #print axioms MCore.OpenMath.BealQ10.powered_no_common
 #print axioms MCore.OpenMath.BealQ10.primitive_to_primitiveReduced

@@ -43,7 +43,8 @@ Kernel-facing no-extra-premise formulation: any proof that the terminal cycle
 alone yields Endpoint must supply an actual Endpoint term.
 -/
 def TerminalCycleClosed : Prop :=
-  terminal_cycle.1 ∧ terminal_cycle.2.1 ∧ terminal_cycle.2.2.1 ∧ terminal_cycle.2.2.2
+  (Endpoint ↔ Gap) ∧ (Gap ↔ Habitant) ∧
+  (Habitant ↔ Inhabitant) ∧ (Inhabitant ↔ Endpoint)
 
 theorem terminalCycleClosed : TerminalCycleClosed := by
   exact ⟨endpoint_gap_iff, gap_habitant_iff, habitant_inhabitant_iff, inhabitant_endpoint_iff⟩
