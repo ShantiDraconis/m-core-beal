@@ -1,0 +1,27 @@
+{
+  "project": "Beal",
+  "parent": "AXM-CROSS-SIGNATURE-002",
+  "state": "CENTRAL_CERTIFIED_REFERENCE",
+  "signature": [
+    "B",
+    "U"
+  ],
+  "local_claims": [
+    {
+      "id": "BEAL-TERMINAL-BRIDGE",
+      "status": "OPEN_BRIDGE",
+      "source_sha": "fe1e5027dbe051cecdf4750ada197a57defae816",
+      "needs_to_appear": [
+        "verified_common_prime_endpoint_producer",
+        "exact_hypothesis_instantiation"
+      ]
+    }
+  ],
+  "central_certificate": {
+    "id": "AXM-CROSS-SIGNATURE-002",
+    "status": "GREEN_FROZEN_CERTIFIED",
+    "certified_source_sha": "08a2894eba8c71779fb44a3583135038a64c96f5",
+    "green_run": 36206406118,
+    "certificate_commit": "4068a82118573fa7ae6a2457d940251e970ebe07"
+  }
+}
