@@ -37,7 +37,7 @@ inductive CanonicalEndpointState where
 
 def EndpointMultiset.collapse
     (s : EndpointMultiset) : CanonicalEndpointState :=
-  match s.openCount = 0, s.closedCount = 0 with
+  match decide (s.openCount = 0), decide (s.closedCount = 0) with
   | true, true => .empty
   | false, true => .openOnly
   | true, false => .closedOnly

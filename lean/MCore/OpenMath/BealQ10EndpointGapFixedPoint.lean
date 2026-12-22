@@ -6,7 +6,7 @@ namespace MCore.OpenMath.BealQ10
 The terminal gap is not a new structural object: by construction it is the
 same proposition already designated as the final mathematical root.
 -/
-def TerminalGapSignature : Prop := FinalMixedExclusion
+def TerminalGapSignature : Prop := FinalRoot
 
 theorem terminal_gap_eq_final_root :
     TerminalGapSignature ↔ FinalRoot := by

@@ -27,7 +27,7 @@ def reopenIter : Nat → Prop → Prop
 
 theorem reopenIter_succ_terminal (n : Nat) (P : Prop) :
     reopenIter (n + 1) P = TerminalGapSignature := by
-  cases n <;> rfl
+  simp [reopenIter, reopenStep]
 
 /--
 The reverse image used by the orchestration layer is the same terminal
