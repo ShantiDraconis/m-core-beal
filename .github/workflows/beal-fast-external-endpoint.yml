@@ -1,0 +1,61 @@
+name: BEAL fast external endpoint
+
+on:
+  push:
+    branches:
+      - attack/beal-open-math-inhabitants-v1
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fast-endpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: t36e_mathlib
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: true
+      - name: Build exact endpoint dependencies
+        working-directory: t36e_mathlib
+        run: |
+          set -euo pipefail
+          mkdir -p MCore
+          lake build MCore.K10 MCore.K8 MCore.BealThreeLaneClosure
+      - name: Kernel check shortest exact endpoint
+        working-directory: t36e_mathlib
+        run: |
+          set -euo pipefail
+          cp ../lean/MCore/BealFastExternalEndpoint.lean MCore/BealFastExternalEndpoint.lean
+          lake env lean MCore/BealFastExternalEndpoint.lean -o .lake/build/lib/lean/MCore/BealFastExternalEndpoint.olean 2>&1 | tee BealFastExternalEndpoint.log
+          if grep -F 'sorryAx' BealFastExternalEndpoint.log; then exit 1; fi
+          cp ../lean/MCore/BealFastClosureAudit.lean MCore/BealFastClosureAudit.lean
+          lake env lean MCore/BealFastClosureAudit.lean 2>&1 | tee BealFastClosureAudit.log
+          if grep -F 'sorryAx' BealFastClosureAudit.log; then exit 1; fi
+      - name: Validate fail-closed endpoint
+        run: |
+          python3 - <<'PY'
+          import json
+          x=json.load(open('CERTIFICATES/BEAL_FAST_EXTERNAL_ENDPOINT.json'))
+          y=json.load(open('CERTIFICATES/BEAL_FAST_CLOSURE_AUDIT.json'))
+          assert x['scientific_state']=='OPEN_MATH'
+          assert x['proof_claimed'] is False
+          assert x['promotion_allowed'] is False
+          assert x['relation_to_beal']=='exact_equivalence'
+          assert y['mathematical_state']=='OPEN_MATH'
+          assert y['exact_remaining_count']==1
+          assert y['exact_remaining_object']=='MCore.BealCommonDivisorProducer'
+          assert y['proof_claimed'] is False
+          assert y['promotion_allowed'] is False
+          PY
+      - name: Boundary
+        run: |
+          echo 'FAST_ENDPOINT_INFRA=GREEN_IF_JOB_SUCCEEDS'
+          echo 'FAST_ENDPOINT_MATH=OPEN_MATH'
+          echo 'MINIMAL_REQUIRED_OBJECT=BealCommonDivisorProducer'
