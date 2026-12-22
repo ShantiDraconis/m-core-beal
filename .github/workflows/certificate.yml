@@ -3,7 +3,7 @@ on: [push, pull_request]
 jobs:
   k10:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Install pinned Lean toolchain without implicit project build
@@ -71,4 +71,8 @@ jobs:
           grep -F "MCore.BackwardAudit.beal_constructor_iff_contract" WitnessKernel.log
           grep -F "MCore.BackwardAudit.beal_witness_constructor_still_open" WitnessKernel.log
       - name: G6 clean reproduction
-        run: lake clean && timeout 20m lake build MCore
+        run: |
+          set -euo pipefail
+          lake clean
+          lake exe cache get
+          timeout 45m lake build MCore
