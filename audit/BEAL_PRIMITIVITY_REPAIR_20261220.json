@@ -1,0 +1,2109 @@
+{
+  "audit_id": "BEAL-Q10-PRIMITIVITY-REPAIR-20261220",
+  "date": "2026-12-20",
+  "historical_pin": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+  "provenance": "Previous commits remain immutable; source author used AI-assisted research and corrections. This is a new repair, not retroactively dated.",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "core_build_status": "PASS",
+  "core_modules_replayed": 50,
+  "distinct_axiom_reports": 124,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "verified_terminal_witnesses": 0,
+  "proofs_of_unconditional_beal": 0,
+  "final_root": "OPEN_MATH",
+  "replay_log_sha256": "6e20449c71206914ea396a85ac7aaf01257f2e7049c057614b4b1ad0ddba624b",
+  "changed_sources": [
+    {
+      "path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+        "commit": "805eb4dbba08cdf0adbb5c4ffb28d55c2e09aecf",
+        "date": "2026-10-06T17:21:48Z",
+        "blob": "dbb2ef5e11ff8c4b0af3765dca81e6bb97a02612",
+        "message": "open-math: identify terminal gap with final endpoint signature",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/805eb4dbba08cdf0adbb5c4ffb28d55c2e09aecf/lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean"
+      },
+      "corrected_blob": "71bf849420622ab412b60ceec43d47219a435b2f",
+      "corrected_sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+        "commit": "abe92eb361091bd21aba8835b25ba895b003f9fa",
+        "date": "2026-10-06T18:59:10Z",
+        "blob": "1194da72363d5a3e4be63a83dbd436ef98eb3cce",
+        "message": "open-math: formalize free endpoint lattice and idempotent four-state collapse",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/abe92eb361091bd21aba8835b25ba895b003f9fa/lean/MCore/OpenMath/BealQ10EndpointLattice.lean"
+      },
+      "corrected_blob": "6c94274bc36ee2be5824902ca09cd6a72fcd0159",
+      "corrected_sha256": "27b3dda6668e9b550045295c8eada88b356f3882df510f60c24cfa6b3dda043e",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10ExternalFLT.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10ExternalFLT.lean",
+        "commit": "a35f272d601f71bc6eec6a3d6949ad54092ac2d2",
+        "date": "2026-10-06T16:34:21Z",
+        "blob": "a038f74e62ecb7ea3fa6b8496996e0d46f1460bf",
+        "message": "open-math: eliminate equal-prime Beal family using pinned full FLT",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/a35f272d601f71bc6eec6a3d6949ad54092ac2d2/lean/MCore/OpenMath/BealQ10ExternalFLT.lean"
+      },
+      "corrected_blob": "7d471371bd48542be28c0ca7915464a8f0381a59",
+      "corrected_sha256": "90bf4abf2bed48eefb6ea832f6489989ecd4f11be12568a8c1ab2096d6b44db9",
+      "status": "EXTERNAL_BUILD_PENDING",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+        "commit": "825e5e8024f41c018a4ddcd39c357e604970f790",
+        "date": "2026-10-06T16:41:33Z",
+        "blob": "eb32ffe87d3b37975650d3dc491c0e5816ecac49",
+        "message": "ci: remove hygiene-trigger words from terminal leaf documentation",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/825e5e8024f41c018a4ddcd39c357e604970f790/lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean"
+      },
+      "corrected_blob": "6405ff569742df5f2699fc3d90b9918e6d8d99fa",
+      "corrected_sha256": "331e29c1d5bb71d075509b25596d7a48f0dcf4d798759888ecf3106b46e04425",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+        "commit": "af41d43bb6d9c75799e9a96aa7bf763d1b6cb6b1",
+        "date": "2026-10-06T16:43:12Z",
+        "blob": "7795287248966882ee1f25a5973d5698ce0cfd8a",
+        "message": "open-math: bind single terminal root directly to Beal endpoint",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/af41d43bb6d9c75799e9a96aa7bf763d1b6cb6b1/lean/MCore/OpenMath/BealQ10FinalRoot.lean"
+      },
+      "corrected_blob": "443962ba3a58788733e8d686d6068af720905a35",
+      "corrected_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+        "commit": "3272a0adb0fe8311a4dd7ec5363cadff9a1fecdc",
+        "date": "2026-10-06T16:26:28Z",
+        "blob": "bb7b2f253705a10e3e0a70c19a7239c91e8ce4ca",
+        "message": "open-math: preserve primitivity through Beal exponent reduction",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/3272a0adb0fe8311a4dd7ec5363cadff9a1fecdc/lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean"
+      },
+      "corrected_blob": "bbc4980a4b438163107bc040eb5658cd56cdd817",
+      "corrected_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+        "commit": "a402518f5a3923b30eb8e11e753ac957f5e47933",
+        "date": "2026-10-06T15:27:13Z",
+        "blob": "cd8fdb09054ef0ed1ff35052bea751d2d9952e0e",
+        "message": "fix(open-math): reuse GREEN exponent reduction and repair seven-family constructors",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/a402518f5a3923b30eb8e11e753ac957f5e47933/lean/MCore/OpenMath/BealQ10SevenFamilies.lean"
+      },
+      "corrected_blob": "989ac2c7b163d43e276a2ab348f4b564c633aacf",
+      "corrected_sha256": "63b2598e92f5656454d477073f60f2847d9b87fa2f6b0ffed706c41b977b0247",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+        "commit": "fe4266c46512fc1447a637ff2a58f4c7f393fdd8",
+        "date": "2026-10-06T16:08:57Z",
+        "blob": "e1c8d5d28f5c71e7b3cc5905be0ddd0f85479c20",
+        "message": "fix(open-math): qualify Q10 material primitive exclusion endpoint",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/fe4266c46512fc1447a637ff2a58f4c7f393fdd8/lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean"
+      },
+      "corrected_blob": "fd330f8794e97004ebbf5ad9c9f53a5557424521",
+      "corrected_sha256": "ee5375f34cdb8fbf5db5e0f839e5ec97533bcf45d59b66d7720a377b295c79b4",
+      "status": "EXTERNAL_BUILD_PENDING",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+        "commit": "78822610b735c0882a86d67aeb6b075673c8d8a2",
+        "date": "2026-10-06T17:40:55Z",
+        "blob": "4b526da05406d8ed03d3faca8e0ebe7c8db22b13",
+        "message": "open-math: formalize endpoint-gap-habitant-inhabitant terminal cycle",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/78822610b735c0882a86d67aeb6b075673c8d8a2/lean/MCore/OpenMath/BealQ10TerminalCycle.lean"
+      },
+      "corrected_blob": "1c423b5d36de482a5bb8f74081f0efd0b09f8af4",
+      "corrected_sha256": "e01a60e45fba6a5d0b803c2fa6baf989851748cb7c52fa33704793a4739a5fbb",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+        "commit": "c6672898a63021813d90a29363dbbc82fddb33fb",
+        "date": "2026-10-06T17:24:00Z",
+        "blob": "e2ab38022bb18361706ae7db7360829275918cd6",
+        "message": "open-math: formalize terminal reopening orbit and reverse collapse",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/c6672898a63021813d90a29363dbbc82fddb33fb/lean/MCore/OpenMath/BealQ10TerminalOrbit.lean"
+      },
+      "corrected_blob": "3eecd40cbe5318060b1f0c16ce23fae8ecec6132",
+      "corrected_sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/ForcingKernel.lean",
+      "old": {
+        "path": "lean/MCore/OpenMath/ForcingKernel.lean",
+        "commit": "a15a5d2da34b2ee5c687a45b681014e0d27b471d",
+        "date": "2026-10-06T19:02:50Z",
+        "blob": "b93da2d423b3097c5371f230f0815a1c82d61a25",
+        "message": "ci: compile complete ordered endpoint cube through length three",
+        "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "url": "https://github.com/ShantiDraconis/m-core-beal/blob/a15a5d2da34b2ee5c687a45b681014e0d27b471d/lean/MCore/OpenMath/ForcingKernel.lean"
+      },
+      "corrected_blob": "8805ffeb718228735c1a452c3c5c39e3c2bb4800",
+      "corrected_sha256": "9c00cbeb658d519c116910060f88495787c1fa7125579f8a0c583f0b51c02508",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "old": null,
+      "corrected_blob": "0ce5a15a433f8fcbaf2b83a71dd2f9bb853a48f7",
+      "corrected_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "old": null,
+      "corrected_blob": "fa7ce21249785bc9bd0d86e5875e635045c3f5e3",
+      "corrected_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "old": null,
+      "corrected_blob": "ebd0ecab561badd8cf253ed58b1bd4a409c6a5a9",
+      "corrected_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7",
+      "status": "CORE_KERNEL_PASS",
+      "source_commit": "See published repair commit and main registry."
+    }
+  ],
+  "historical_lineage": [
+    {
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "commit": "3272a0adb0fe8311a4dd7ec5363cadff9a1fecdc",
+      "date": "2026-10-06T16:26:28Z",
+      "blob": "bb7b2f253705a10e3e0a70c19a7239c91e8ce4ca",
+      "message": "open-math: preserve primitivity through Beal exponent reduction",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/3272a0adb0fe8311a4dd7ec5363cadff9a1fecdc/lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "commit": "a402518f5a3923b30eb8e11e753ac957f5e47933",
+      "date": "2026-10-06T15:27:13Z",
+      "blob": "cd8fdb09054ef0ed1ff35052bea751d2d9952e0e",
+      "message": "fix(open-math): reuse GREEN exponent reduction and repair seven-family constructors",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/a402518f5a3923b30eb8e11e753ac957f5e47933/lean/MCore/OpenMath/BealQ10SevenFamilies.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+      "commit": "fe4266c46512fc1447a637ff2a58f4c7f393fdd8",
+      "date": "2026-10-06T16:08:57Z",
+      "blob": "e1c8d5d28f5c71e7b3cc5905be0ddd0f85479c20",
+      "message": "fix(open-math): qualify Q10 material primitive exclusion endpoint",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/fe4266c46512fc1447a637ff2a58f4c7f393fdd8/lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10ExternalFLT.lean",
+      "commit": "a35f272d601f71bc6eec6a3d6949ad54092ac2d2",
+      "date": "2026-10-06T16:34:21Z",
+      "blob": "a038f74e62ecb7ea3fa6b8496996e0d46f1460bf",
+      "message": "open-math: eliminate equal-prime Beal family using pinned full FLT",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/a35f272d601f71bc6eec6a3d6949ad54092ac2d2/lean/MCore/OpenMath/BealQ10ExternalFLT.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "commit": "825e5e8024f41c018a4ddcd39c357e604970f790",
+      "date": "2026-10-06T16:41:33Z",
+      "blob": "eb32ffe87d3b37975650d3dc491c0e5816ecac49",
+      "message": "ci: remove hygiene-trigger words from terminal leaf documentation",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/825e5e8024f41c018a4ddcd39c357e604970f790/lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "commit": "af41d43bb6d9c75799e9a96aa7bf763d1b6cb6b1",
+      "date": "2026-10-06T16:43:12Z",
+      "blob": "7795287248966882ee1f25a5973d5698ce0cfd8a",
+      "message": "open-math: bind single terminal root directly to Beal endpoint",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/af41d43bb6d9c75799e9a96aa7bf763d1b6cb6b1/lean/MCore/OpenMath/BealQ10FinalRoot.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "commit": "805eb4dbba08cdf0adbb5c4ffb28d55c2e09aecf",
+      "date": "2026-10-06T17:21:48Z",
+      "blob": "dbb2ef5e11ff8c4b0af3765dca81e6bb97a02612",
+      "message": "open-math: identify terminal gap with final endpoint signature",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/805eb4dbba08cdf0adbb5c4ffb28d55c2e09aecf/lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "commit": "c6672898a63021813d90a29363dbbc82fddb33fb",
+      "date": "2026-10-06T17:24:00Z",
+      "blob": "e2ab38022bb18361706ae7db7360829275918cd6",
+      "message": "open-math: formalize terminal reopening orbit and reverse collapse",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/c6672898a63021813d90a29363dbbc82fddb33fb/lean/MCore/OpenMath/BealQ10TerminalOrbit.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/ForcingKernel.lean",
+      "commit": "a15a5d2da34b2ee5c687a45b681014e0d27b471d",
+      "date": "2026-10-06T19:02:50Z",
+      "blob": "b93da2d423b3097c5371f230f0815a1c82d61a25",
+      "message": "ci: compile complete ordered endpoint cube through length three",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/a15a5d2da34b2ee5c687a45b681014e0d27b471d/lean/MCore/OpenMath/ForcingKernel.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "commit": "abe92eb361091bd21aba8835b25ba895b003f9fa",
+      "date": "2026-10-06T18:59:10Z",
+      "blob": "1194da72363d5a3e4be63a83dbd436ef98eb3cce",
+      "message": "open-math: formalize free endpoint lattice and idempotent four-state collapse",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/abe92eb361091bd21aba8835b25ba895b003f9fa/lean/MCore/OpenMath/BealQ10EndpointLattice.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "commit": "78822610b735c0882a86d67aeb6b075673c8d8a2",
+      "date": "2026-10-06T17:40:55Z",
+      "blob": "4b526da05406d8ed03d3faca8e0ebe7c8db22b13",
+      "message": "open-math: formalize endpoint-gap-habitant-inhabitant terminal cycle",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/78822610b735c0882a86d67aeb6b075673c8d8a2/lean/MCore/OpenMath/BealQ10TerminalCycle.lean"
+    },
+    {
+      "path": "lean/MCore/OpenMath/BealQ10ExponentReduction.lean",
+      "commit": "dff69f5b5cb61442894af14e42109290ab83c3e3",
+      "date": "2026-10-06T14:01:34Z",
+      "blob": "ad1293f7f5afbad556efe3506514c21b50ef8221",
+      "message": "open-math: reduce Beal Q10 exponents to 4 or odd-prime divisors",
+      "pinned": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "url": "https://github.com/ShantiDraconis/m-core-beal/blob/dff69f5b5cb61442894af14e42109290ab83c3e3/lean/MCore/OpenMath/BealQ10ExponentReduction.lean"
+    }
+  ],
+  "five_mixed_obligations": [
+    {
+      "id": "twoFourPrime",
+      "historical_unrestricted_counterexample": "4^4+4^4=8^3",
+      "old_obligation": "REFUTED",
+      "corrected_domain": "PrimitiveReducedCandidate",
+      "corrected_witness": "NONPRIMITIVE_REJECTED_KERNEL_PASS",
+      "remaining": "PRIMITIVE_EXCLUSION_NOT_INDEPENDENTLY_PROVEN",
+      "sorted_cases": "(3,4,4) or bulk",
+      "openai_routes": [
+        "small344",
+        "bulk"
+      ],
+      "negative_control": "MCore.OpenMath.BealQ10.Audit.twoFourPrimeNotEliminated",
+      "rejection_proof": "MCore.OpenMath.BealQ10.Audit.twoFourPrimeRejectedByPrimitivity"
+    },
+    {
+      "id": "oneFourEqualPrimes",
+      "historical_unrestricted_counterexample": "2^3+2^3=2^4",
+      "old_obligation": "REFUTED",
+      "corrected_domain": "PrimitiveReducedCandidate",
+      "corrected_witness": "NONPRIMITIVE_REJECTED_KERNEL_PASS",
+      "remaining": "PRIMITIVE_EXCLUSION_NOT_INDEPENDENTLY_PROVEN",
+      "sorted_cases": "(3,3,4) or bulk",
+      "openai_routes": [
+        "small334",
+        "bulk"
+      ],
+      "negative_control": "MCore.OpenMath.BealQ10.Audit.oneFourEqualPrimesNotEliminated",
+      "rejection_proof": "MCore.OpenMath.BealQ10.Audit.oneFourEqualPrimesRejectedByPrimitivity"
+    },
+    {
+      "id": "oneFourDistinctPrimes",
+      "historical_unrestricted_counterexample": "32^3+8^5=16^4",
+      "old_obligation": "REFUTED",
+      "corrected_domain": "PrimitiveReducedCandidate",
+      "corrected_witness": "NONPRIMITIVE_REJECTED_KERNEL_PASS",
+      "remaining": "PRIMITIVE_EXCLUSION_NOT_INDEPENDENTLY_PROVEN",
+      "sorted_cases": "(3,4,5), (3,4,p>=7), or bulk",
+      "openai_routes": [
+        "mixed345",
+        "mixed34",
+        "bulk"
+      ],
+      "negative_control": "MCore.OpenMath.BealQ10.Audit.oneFourDistinctPrimesNotEliminated",
+      "rejection_proof": "MCore.OpenMath.BealQ10.Audit.oneFourDistinctPrimesRejectedByPrimitivity"
+    },
+    {
+      "id": "twoEqualOddPrimes",
+      "historical_unrestricted_counterexample": "8^3+8^3=4^5",
+      "old_obligation": "REFUTED",
+      "corrected_domain": "PrimitiveReducedCandidate",
+      "corrected_witness": "NONPRIMITIVE_REJECTED_KERNEL_PASS",
+      "remaining": "PRIMITIVE_EXCLUSION_NOT_INDEPENDENTLY_PROVEN",
+      "sorted_cases": "(3,3,p>=5) or bulk",
+      "openai_routes": [
+        "mixed33",
+        "bulk"
+      ],
+      "negative_control": "MCore.OpenMath.BealQ10.Audit.twoEqualOddPrimesNotEliminated",
+      "rejection_proof": "MCore.OpenMath.BealQ10.Audit.twoEqualOddPrimesRejectedByPrimitivity"
+    },
+    {
+      "id": "threeDistinctOddPrimes",
+      "historical_unrestricted_counterexample": "128^5+32^7=4096^3",
+      "old_obligation": "REFUTED",
+      "corrected_domain": "PrimitiveReducedCandidate",
+      "corrected_witness": "NONPRIMITIVE_REJECTED_KERNEL_PASS",
+      "remaining": "PRIMITIVE_EXCLUSION_NOT_INDEPENDENTLY_PROVEN",
+      "sorted_cases": "bulk",
+      "openai_routes": [
+        "bulk"
+      ],
+      "negative_control": "MCore.OpenMath.BealQ10.Audit.threeDistinctOddPrimesNotEliminated",
+      "rejection_proof": "MCore.OpenMath.BealQ10.Audit.threeDistinctOddPrimesRejectedByPrimitivity"
+    }
+  ],
+  "diagonal_obligations": [
+    {
+      "id": "allFour",
+      "status": "EXTERNAL_FLT4_NOT_REPLAYED",
+      "path": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+      "name": "allFour_eliminated_mathlib"
+    },
+    {
+      "id": "equalOddPrime",
+      "status": "EXTERNAL_FLT_NOT_REPLAYED",
+      "path": "lean/MCore/OpenMath/BealQ10ExternalFLT.lean",
+      "name": "equalOddPrime_eliminated_external"
+    }
+  ],
+  "openai_reference": {
+    "repo": "openai/math",
+    "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "beal_release_commit": "b114a055eff859a44125453ac48797b1e16702db",
+    "release_commit_utc": "2026-12-15T07:37:17Z",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "status": "SOURCE_AND_SIGNATURES_LOCATED_NOT_LOCALLY_REPLAYED",
+    "routes": [
+      {
+        "id": "bulk",
+        "path": "lean/OAI/NumberTheory/Beal/Pair.lean",
+        "blob": "d5f3998168e4484b6a16dec63308cbcbb851f722",
+        "line": 220,
+        "signature": "public theorem exclude (rb : RationalBounds) (d6 : DegreeSix) (d12 : DegreeTwelve)\n    \u2983i j k : \u2115\u2984 (hi : ReducedExponent i) (hj : ReducedExponent j) (hk : ReducedExponent k)\n    (ij : i \u2264 j) (jk : j \u2264 k) (h : i \u2265 4 \u2228 j \u2265 5) : Exclude i j k := by\n  by_cases i4 : 4 \u2264 i\n  \u00b7 exact allFour rb hi hj hk i4 ij jk\n  have : i = 3 := by have := hi.1; omega",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/Pair.lean#L220"
+      },
+      {
+        "id": "mixed33",
+        "path": "lean/OAI/NumberTheory/Beal/TwoCubes/Main.lean",
+        "blob": "68bd4c846ee04ba48c1d9df6fd94a722cc872660",
+        "line": 25,
+        "signature": "public theorem exclude33k (global : Global Shape.Local)\n    \u2983k : \u2115\u2984 (hp : k.Prime) (hk : 5 \u2264 k) : Exclude 3 3 k := by\n  intro a b c h\n  have odd3 : Odd 3 := by decide\n  have a0 : (a:\u2124) \u2260 0 := Int.ofNat_ne_zero.mpr (odd3.pow_pos_iff.mp h.a_pos).ne'\n  have b0 : (b:\u2124) \u2260 0 := Int.ofNat_ne_zero.mpr (odd3.pow_pos_iff.mp h.b_pos).ne'",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/TwoCubes/Main.lean#L25"
+      },
+      {
+        "id": "mixed345",
+        "path": "lean/OAI/NumberTheory/Beal/Edwards/Main.lean",
+        "blob": "afbcdf5ebdb4a7da5f14ccde281e46f8e82e8f1a",
+        "line": 15,
+        "signature": "public theorem exclude345 (d6 : Cyclic.DegreeSix) (d12 : Cyclic.DegreeTwelve) :\n    Exclude 3 4 5 := by\n  refine via_bad d6 d12 ?_\n  intro z y bad\n  obtain \u27e8_,_,_,_,o\u27e9 := descent bad\n  exact Search.impossible o",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/Edwards/Main.lean#L15"
+      },
+      {
+        "id": "mixed34",
+        "path": "lean/OAI/NumberTheory/Beal/Mordell/Signature34.lean",
+        "blob": "10de68ce5e2ff3952191fd2a5d08ddc90b9139f1",
+        "line": 94,
+        "signature": "theorem exclude34 (klein : Klein.HeightExclusion) :\n    \u2200 \u2983k : \u2115\u2984, k.Prime \u2192 7 \u2264 k \u2192 Exclude 3 4 k := by\n  intro k prime hk a b c h\n  have odd := prime.odd_of_ne_two (by omega)\n  have ha := root_pos h.a_pos (by decide)\n  have hb := root_pos h.b_pos (by decide)",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/Mordell/Signature34.lean#L94"
+      },
+      {
+        "id": "small333",
+        "path": "lean/OAI/NumberTheory/Beal/SmallSignatures.lean",
+        "blob": "b578bfe5a12eddc8759cd8402a7ea849c97c5eac",
+        "line": 18,
+        "signature": "public theorem exclude333 : Exclude 3 3 3 := by\n  intro a b c h\n  have ha := nz h.a_pos (by decide)\n  have hb := nz h.b_pos (by decide)\n  have hc := nz h.c_pos (by decide)\n  rcases h.eqn with e | e | e",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/SmallSignatures.lean#L18"
+      },
+      {
+        "id": "small334",
+        "path": "lean/OAI/NumberTheory/Beal/SmallSignatures.lean",
+        "blob": "b578bfe5a12eddc8759cd8402a7ea849c97c5eac",
+        "line": 37,
+        "signature": "public theorem exclude334 : Exclude 3 3 4 := by\n  intro a b c h\n  have ha := (ipos h.a_pos (by decide)).ne'\n  have hb := (ipos h.b_pos (by decide)).ne'\n  have hc := ipos h.c_pos (by decide)\n  have hab := cop h.ab (by decide)",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/SmallSignatures.lean#L37"
+      },
+      {
+        "id": "small344",
+        "path": "lean/OAI/NumberTheory/Beal/SmallSignatures.lean",
+        "blob": "b578bfe5a12eddc8759cd8402a7ea849c97c5eac",
+        "line": 50,
+        "signature": "public theorem exclude344 : Exclude 3 4 4 := by\n  intro a b c h\n  have ha := (ipos h.a_pos (by decide)).ne'\n  have hb := (ipos h.b_pos (by decide)).ne'\n  have hc := (ipos h.c_pos (by decide)).ne'\n  have hbc := cop h.bc (by decide)",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/SmallSignatures.lean#L50"
+      },
+      {
+        "id": "endpoint",
+        "path": "lean/OAI/NumberTheory/Beal/Main.lean",
+        "blob": "31b30a96676b88b03399c223103ff72edbe320d7",
+        "line": 31,
+        "signature": "theorem conjecture :\n  \u2200 a b c x y z : \u2115, 0 < a \u2192 0 < b \u2192 0 < c \u2192\n    3 \u2264 x \u2192 3 \u2264 y \u2192 3 \u2264 z \u2192\n    a ^ x + b ^ y = c ^ z \u2192\n    \u2203 p : \u2115, Nat.Prime p \u2227 p \u2223 a \u2227 p \u2223 b \u2227 p \u2223 c := by\n  have height := global_of_spectral @Spectral.inequality localBridge",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/Main.lean#L31"
+      }
+    ],
+    "interface_proofs": [
+      "primitiveReduced_powerSum",
+      "sortedSignatureMinCut_iff_finalRoot",
+      "externalBealCommonDivisor_iff_beal",
+      "externalBealCommonDivisor_to_finalRoot",
+      "finalRoot_iff_beal"
+    ]
+  },
+  "blocks": [
+    "The historical Mathlib pin requires Lean 4.33.0, while this branch uses 4.33.1; optional diagonal wrapper modules were not replayed.",
+    "OpenAI uses Lean 4.34.1 and a distinct Mathlib dependency pin. No proof transfer has been executed against the external environment.",
+    "The seven primitive obligations are now soundly stated; no verified inhabitant of the full root was produced."
+  ],
+  "compiled_modules": [
+    {
+      "module": "MCore.BealSpecification",
+      "path": "lean/MCore/BealSpecification.lean",
+      "sha256": "6f880a8c71b13e46cfd2783a8d236ec03818ab7f379d0246dd2e5dfdfaf3a80a"
+    },
+    {
+      "module": "MCore.BackwardAudit.WithoutOracle",
+      "path": "lean/MCore/BackwardAudit/WithoutOracle.lean",
+      "sha256": "4de44bfaf367d267ea20a4135736b41a6014fb5a2a62bfb23221d3b4f544b93d"
+    },
+    {
+      "module": "MCore.OpenMath.P02RejectionBealInvariantProbe",
+      "path": "lean/MCore/OpenMath/P02RejectionBealInvariantProbe.lean",
+      "sha256": "1fa41bfd33f1b5d2024d84a05ead642ac0a2edc4a432fb0edd0c3e4b065e9217"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10PrimitiveExclusion",
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveExclusion.lean",
+      "sha256": "ed80a13190c2b447f0fc0a7d30cb9fce1b3df7176f8b942e8765884d4ad930dc"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10Parity",
+      "path": "lean/MCore/OpenMath/BealQ10Parity.lean",
+      "sha256": "8cce263946c6019b4c20fb2199f12c37d5601b1149765995c636c67c983762f5"
+    },
+    {
+      "module": "MCore.Signature",
+      "path": "lean/MCore/Signature.lean",
+      "sha256": "b295056afe7d8b4832377e0cbc67ceede72688c344705474d3803dba5a0d15ad"
+    },
+    {
+      "module": "MCore.Boundary",
+      "path": "lean/MCore/Boundary.lean",
+      "sha256": "e2a3396e0236c51b66163fb5bb7c21bc92a0dd629688082668d1089a8bfe591a"
+    },
+    {
+      "module": "MCore.K0",
+      "path": "lean/MCore/K0.lean",
+      "sha256": "487e36e32fd0b0838b64f3d491e32f369a094308eb3730d031019102ad1263b4"
+    },
+    {
+      "module": "MCore.K1",
+      "path": "lean/MCore/K1.lean",
+      "sha256": "f943d2541202fd0eecd99ae2539ca70ddbd59a9fd8438c2ed81046aa7e2441fb"
+    },
+    {
+      "module": "MCore.K2",
+      "path": "lean/MCore/K2.lean",
+      "sha256": "3f1a0e012517f9e673b49f4c422b992ba480adfe768f7c36314a80a3bc753343"
+    },
+    {
+      "module": "MCore.K3",
+      "path": "lean/MCore/K3.lean",
+      "sha256": "dfdcfbafe415cd62707f5eaff511aa18c1725d6374d433fc5696c20cb8c58b1f"
+    },
+    {
+      "module": "MCore.K4",
+      "path": "lean/MCore/K4.lean",
+      "sha256": "c37128beda714ef4e9336461a9bde0a194f3b1b1557c97c030b3aba594190533"
+    },
+    {
+      "module": "MCore.K5",
+      "path": "lean/MCore/K5.lean",
+      "sha256": "ec71bf2b5c20db2979c4b596a3210280a0dffa0f919e8ae47eb0c6285e85edf9"
+    },
+    {
+      "module": "MCore.K6",
+      "path": "lean/MCore/K6.lean",
+      "sha256": "9c4512319152a050c3396d673e6d97baefda358fb71cf2c3138d0a9d4d1c3d0e"
+    },
+    {
+      "module": "MCore.K7",
+      "path": "lean/MCore/K7.lean",
+      "sha256": "0238d3ccaf8586df995d581e1b5528e362248b3cf570ce215cf9c7e5b5f3995e"
+    },
+    {
+      "module": "MCore.K8",
+      "path": "lean/MCore/K8.lean",
+      "sha256": "b54676410879afbd8896e8196df63cd511c29973229010596e362e3bdecbf4cd"
+    },
+    {
+      "module": "MCore.GCDSignature",
+      "path": "lean/MCore/GCDSignature.lean",
+      "sha256": "3b763f780c5bbdd68b01acb1d233732448d38dfccda92339202b670a3dbcf0c7"
+    },
+    {
+      "module": "MCore.K9.Core.Arith",
+      "path": "lean/MCore/K9/Core/Arith.lean",
+      "sha256": "8b5e0a520afdec6b8a57e302ae16bac0ed24e874e8e775fb327cd7445abfac03"
+    },
+    {
+      "module": "MCore.K9",
+      "path": "lean/MCore/K9.lean",
+      "sha256": "959c7c05f5c913be70bfc2ac6cc09c768f46b02dc9a82cec214363a7249b0975"
+    },
+    {
+      "module": "MCore.K10",
+      "path": "lean/MCore/K10.lean",
+      "sha256": "53437ddea05e8fe41c63ebccba8211036998cab7b7ad3bb2bbb28b540ddc7f0c"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10ExponentReduction",
+      "path": "lean/MCore/OpenMath/BealQ10ExponentReduction.lean",
+      "sha256": "8a2cc75737c9b5204380c8a8b270dd60641daaed149c3b546c4b98dd63c3463e"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10SevenFamilies",
+      "path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "sha256": "63b2598e92f5656454d477073f60f2847d9b87fa2f6b0ffed706c41b977b0247"
+    },
+    {
+      "module": "MCore.V012",
+      "path": "lean/MCore/V012.lean",
+      "sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "module": "MCore.T7",
+      "path": "lean/MCore/T7.lean",
+      "sha256": "db8ce8fcc174871673448c6cedfdde4660e1ca7b7c19d5ebcc36221843482062"
+    },
+    {
+      "module": "MCore.T8",
+      "path": "lean/MCore/T8.lean",
+      "sha256": "8f773d2d3b81c4380559dfeaea65d017445cb1c9a6db37ffa4a42ebba6caf2ce"
+    },
+    {
+      "module": "MCore.T9",
+      "path": "lean/MCore/T9.lean",
+      "sha256": "201cd28cf4ac3be419308bdc54a6266879494ad57be8247e01f1d83d824a86c9"
+    },
+    {
+      "module": "MCore.T10",
+      "path": "lean/MCore/T10.lean",
+      "sha256": "7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23"
+    },
+    {
+      "module": "MCore.T11",
+      "path": "lean/MCore/T11.lean",
+      "sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10PrimitiveReduced",
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10PrimitiveFamilyCut",
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10FinalMixedLeaf",
+      "path": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "sha256": "331e29c1d5bb71d075509b25596d7a48f0dcf4d798759888ecf3106b46e04425"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10FinalRoot",
+      "path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10SortedSignatureBridge",
+      "path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10PrimitiveRegression",
+      "path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10TerminalFixedPoint",
+      "path": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "sha256": "9cec6d77755a3ff5980896ba15090a209a4252cf51797ec3fe90b8a324f9d9c9"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10EndpointGapFixedPoint",
+      "path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10TerminalOrbit",
+      "path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10TerminalInhabitantBehavior",
+      "path": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "sha256": "f68d6e389dfc7fd4811a440a597d959da942b0af8d54fbf97bdb6e0d4ef9481d"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10TerminalCycle",
+      "path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "sha256": "e01a60e45fba6a5d0b803c2fa6baf989851748cb7c52fa33704793a4739a5fbb"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10Core012Dynamics",
+      "path": "lean/MCore/OpenMath/BealQ10Core012Dynamics.lean",
+      "sha256": "4036739cdeda426c2e8e457d4e6e28aa3c6a01205f907651c1e29aaaf18f8deb"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10PairNormalization",
+      "path": "lean/MCore/OpenMath/BealQ10PairNormalization.lean",
+      "sha256": "107c9622713219f7118a125622bfce3b833fd332962dce607cad2182861a6d80"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10FinalPolarity",
+      "path": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "sha256": "f95a2466ac72c66b2faed83253ca6b6ec1f304eb6c9ae82fbd3cc6f94ce3f84c"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10FinalReflexivity",
+      "path": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "sha256": "0a2926969a40882968126f6f4c1d327bc0fd90b230a54c5173d7ec065ef420ec"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10TerminalClosureTransition",
+      "path": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "sha256": "67f10d7405bc03c2a002c80cb20c6ae6eaa2a165e9ebf15cf13cdb773b3e0a0f"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10RPAFiveView",
+      "path": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "sha256": "9ab97e0428c5ed6b2b1dc7e64cb2048e1cc1153e1629fe832b9b25071fcaa13e"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10DualEndpointState",
+      "path": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "sha256": "556fcc573f4ff98a096ecfa5497c3a9fc8223075d83904faff562b79a390d2fe"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10EndpointLattice",
+      "path": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "sha256": "27b3dda6668e9b550045295c8eada88b356f3882df510f60c24cfa6b3dda043e"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10EndpointCube3",
+      "path": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "sha256": "56ca72b798749013a9101f2ee4fb077e1bf7ba969b5a45c7d3c97d96e4db2c1b"
+    },
+    {
+      "module": "MCore.OpenMath.ForcingKernel",
+      "path": "lean/MCore/OpenMath/ForcingKernel.lean",
+      "sha256": "9c00cbeb658d519c116910060f88495787c1fa7125579f8a0c583f0b51c02508"
+    },
+    {
+      "module": "MCore.OpenMath.BealQ10StructuralAll",
+      "path": "lean/MCore/OpenMath/BealQ10StructuralAll.lean",
+      "sha256": "b71d7fc0a83902e692a80ee613e7f0ce464a42a93dd2974c948315f6b5bf7991"
+    }
+  ],
+  "axiom_reports": [
+    {
+      "declaration": "MCore.BackwardAudit.beal_without_oracle_still_open",
+      "axioms": [],
+      "reported_in": "lean/MCore/BackwardAudit/WithoutOracle.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/BackwardAudit/WithoutOracle.lean",
+      "line": 14,
+      "source_sha256": "4de44bfaf367d267ea20a4135736b41a6014fb5a2a62bfb23221d3b4f544b93d"
+    },
+    {
+      "declaration": "MCore.BackwardAudit.witness_contract_closes_beal",
+      "axioms": [],
+      "reported_in": "lean/MCore/BackwardAudit/WithoutOracle.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/BackwardAudit/WithoutOracle.lean",
+      "line": 8,
+      "source_sha256": "4de44bfaf367d267ea20a4135736b41a6014fb5a2a62bfb23221d3b4f544b93d"
+    },
+    {
+      "declaration": "MCore.OpenMath.Beal.close_from_first_real_open_math",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/ForcingKernel.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/ForcingKernel.lean",
+      "line": 38,
+      "source_sha256": "9c00cbeb658d519c116910060f88495787c1fa7125579f8a0c583f0b51c02508"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.oneFourDistinctPrimesNotEliminated",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 103,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.oneFourDistinctPrimesRejectedByPrimitivity",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 169,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.oneFourEqualPrimesNotEliminated",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 81,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.oneFourEqualPrimesRejectedByPrimitivity",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 162,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.threeDistinctOddPrimesNotEliminated",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 147,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.threeDistinctOddPrimesRejectedByPrimitivity",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 183,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.twoEqualOddPrimesNotEliminated",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 125,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.twoEqualOddPrimesRejectedByPrimitivity",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 176,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.twoFourPrimeNotEliminated",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 59,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.Audit.twoFourPrimeRejectedByPrimitivity",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveRegression.lean",
+      "line": 155,
+      "source_sha256": "afa537388c220dac1d1df8bf46e96535682d8487386a8422e1f207c6874a3acd"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.SixFamilyMinCut.eliminates_seven_with_diagonal",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "line": 36,
+      "source_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.beal_to_finalRoot",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 55,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.beal_to_sortedPowerExclude",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 168,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.beal_to_sortedSignatureMinCut",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 203,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.closedMath_to_openMath",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "line": 11,
+      "source_sha256": "67f10d7405bc03c2a002c80cb20c6ae6eaa2a165e9ebf15cf13cdb773b3e0a0f"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.core012Certificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10Core012Dynamics.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10Core012Dynamics.lean",
+      "line": 76,
+      "source_sha256": "4036739cdeda426c2e8e457d4e6e28aa3c6a01205f907651c1e29aaaf18f8deb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.cycle_inhabited_iff_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "line": 31,
+      "source_sha256": "e01a60e45fba6a5d0b803c2fa6baf989851748cb7c52fa33704793a4739a5fbb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.diagonalFamilyMinCut_of_beal",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "line": 104,
+      "source_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.dualEndpointState_iff_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "line": 76,
+      "source_sha256": "556fcc573f4ff98a096ecfa5497c3a9fc8223075d83904faff562b79a390d2fe"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.endpointCube3Certificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "line": 108,
+      "source_sha256": "56ca72b798749013a9101f2ee4fb077e1bf7ba969b5a45c7d3c97d96e4db2c1b"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.endpointGapFixedPointCertificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "line": 47,
+      "source_sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.endpointLatticeCertificate",
+      "axioms": [
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "line": 129,
+      "source_sha256": "27b3dda6668e9b550045295c8eada88b356f3882df510f60c24cfa6b3dda043e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.endpoint_tags_distinct",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "line": 25,
+      "source_sha256": "556fcc573f4ff98a096ecfa5497c3a9fc8223075d83904faff562b79a390d2fe"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.endpoint_to_rpaDualConfirmation",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "line": 46,
+      "source_sha256": "9ab97e0428c5ed6b2b1dc7e64cb2048e1cc1153e1629fe832b9b25071fcaa13e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.exponent_reduction",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10ExponentReduction.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10ExponentReduction.lean",
+      "line": 21,
+      "source_sha256": "8a2cc75737c9b5204380c8a8b270dd60641daaed149c3b546c4b98dd63c3463e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.externalBealCommonDivisor_iff_beal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 69,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.externalBealCommonDivisor_to_finalRoot",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 96,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.finalMixedExclusion_closes_Q10",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "line": 9,
+      "source_sha256": "331e29c1d5bb71d075509b25596d7a48f0dcf4d798759888ecf3106b46e04425"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.finalMixedProducer_closes_Q10",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalMixedLeaf.lean",
+      "line": 19,
+      "source_sha256": "331e29c1d5bb71d075509b25596d7a48f0dcf4d798759888ecf3106b46e04425"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.finalPolarityCertificate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "line": 51,
+      "source_sha256": "f95a2466ac72c66b2faed83253ca6b6ec1f304eb6c9ae82fbd3cc6f94ce3f84c"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.finalReflexivityCertificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "line": 36,
+      "source_sha256": "0a2926969a40882968126f6f4c1d327bc0fd90b230a54c5173d7ec065ef420ec"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.finalRoot_closes_beal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 49,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.finalRoot_iff_beal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 58,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.fiveMixedFamilyMinCut_closes_Q10_with_diagonal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "line": 87,
+      "source_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.fiveMixedFamilyMinCut_of_beal",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "line": 109,
+      "source_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.fullMaterial_iff_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointLattice.lean",
+      "line": 115,
+      "source_sha256": "27b3dda6668e9b550045295c8eada88b356f3882df510f60c24cfa6b3dda043e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.globalExternalRoot_closes_beal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 108,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.inhabitantBehavior_of_orbit",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "line": 50,
+      "source_sha256": "f68d6e389dfc7fd4811a440a597d959da942b0af8d54fbf97bdb6e0d4ef9481d"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.materialPrimitiveExclusion_closes_beal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalRoot.lean",
+      "line": 26,
+      "source_sha256": "81189fba9936c76637dee34bbb8f1bcd3aa738bc8763fd98df7ab8566d4ecf6a"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.normalizeTerminal_idempotent",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "line": 35,
+      "source_sha256": "9cec6d77755a3ff5980896ba15090a209a4252cf51797ec3fe90b8a324f9d9c9"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.not_closedMath_iff_notOpenMath",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "line": 36,
+      "source_sha256": "f95a2466ac72c66b2faed83253ca6b6ec1f304eb6c9ae82fbd3cc6f94ce3f84c"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.not_closedMath_ne_self",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "line": 11,
+      "source_sha256": "0a2926969a40882968126f6f4c1d327bc0fd90b230a54c5173d7ec065ef420ec"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.not_endpoint_iff_not_endpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "line": 28,
+      "source_sha256": "f95a2466ac72c66b2faed83253ca6b6ec1f304eb6c9ae82fbd3cc6f94ce3f84c"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.not_openMath_ne_self",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalReflexivity.lean",
+      "line": 6,
+      "source_sha256": "0a2926969a40882968126f6f4c1d327bc0fd90b230a54c5173d7ec065ef420ec"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.openMath_iff_closedMath",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10FinalPolarity.lean",
+      "line": 12,
+      "source_sha256": "f95a2466ac72c66b2faed83253ca6b6ec1f304eb6c9ae82fbd3cc6f94ce3f84c"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.openMath_to_closedMath",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "line": 8,
+      "source_sha256": "67f10d7405bc03c2a002c80cb20c6ae6eaa2a165e9ebf15cf13cdb773b3e0a0f"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.open_closed_order_distinct",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "line": 79,
+      "source_sha256": "56ca72b798749013a9101f2ee4fb077e1bf7ba969b5a45c7d3c97d96e4db2c1b"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.pairNormalizationCertificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PairNormalization.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PairNormalization.lean",
+      "line": 52,
+      "source_sha256": "107c9622713219f7118a125622bfce3b833fd332962dce607cad2182861a6d80"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.powered_no_common",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "line": 65,
+      "source_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitiveReduced_impossible_of_beal",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "line": 93,
+      "source_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitiveReduced_pairwise",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "line": 135,
+      "source_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitiveReduced_powerSum",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 26,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitiveReduced_powered_pairwise",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "line": 145,
+      "source_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_exactlyOneEven",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10Parity.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10Parity.lean",
+      "line": 133,
+      "source_sha256": "8cce263946c6019b4c20fb2199f12c37d5601b1149765995c636c67c983762f5"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_exponents_reduce",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10ExponentReduction.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10ExponentReduction.lean",
+      "line": 62,
+      "source_sha256": "8a2cc75737c9b5204380c8a8b270dd60641daaed149c3b546c4b98dd63c3463e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_no_common",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "line": 54,
+      "source_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_seven_family",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "line": 219,
+      "source_sha256": "63b2598e92f5656454d477073f60f2847d9b87fa2f6b0ffed706c41b977b0247"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_seven_family_preserving",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "line": 154,
+      "source_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_to_primitiveReduced",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveReduced.lean",
+      "line": 82,
+      "source_sha256": "551b8a3f40b47b5ac122e5f5110d0d3b52c4f91c18d3b26cb8ee92ffe1cc1633"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.primitive_to_reduced",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "line": 26,
+      "source_sha256": "63b2598e92f5656454d477073f60f2847d9b87fa2f6b0ffed706c41b977b0247"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.reduced_signature_seven_family",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SevenFamilies.lean",
+      "line": 118,
+      "source_sha256": "63b2598e92f5656454d477073f60f2847d9b87fa2f6b0ffed706c41b977b0247"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.reopenIter_succ_terminal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "line": 28,
+      "source_sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.reopenStep_idempotent",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "line": 15,
+      "source_sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.reopenTerminal_no_new_information",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "line": 29,
+      "source_sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.rpaDualConfirmation_iff_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "line": 68,
+      "source_sha256": "9ab97e0428c5ed6b2b1dc7e64cb2048e1cc1153e1629fe832b9b25071fcaa13e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.rpaDualConfirmation_to_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "line": 63,
+      "source_sha256": "9ab97e0428c5ed6b2b1dc7e64cb2048e1cc1153e1629fe832b9b25071fcaa13e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.rpaEndpointCertificate_of_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "line": 94,
+      "source_sha256": "556fcc573f4ff98a096ecfa5497c3a9fc8223075d83904faff562b79a390d2fe"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.rpaEndpointCertificate_to_endpoint",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10DualEndpointState.lean",
+      "line": 104,
+      "source_sha256": "556fcc573f4ff98a096ecfa5497c3a9fc8223075d83904faff562b79a390d2fe"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.rpaFiveViewCertificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10RPAFiveView.lean",
+      "line": 89,
+      "source_sha256": "9ab97e0428c5ed6b2b1dc7e64cb2048e1cc1153e1629fe832b9b25071fcaa13e"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.sixFamilyMinCut_closes_Q10_with_diagonal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10PrimitiveFamilyCut.lean",
+      "line": 57,
+      "source_sha256": "5204e2cb4ace798b6b95c65ee5407409e6b2b2fb1de7567ef60be7ac0a292e92"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.sortedSignatureMinCut_eliminates_candidate",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 100,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.sortedSignatureMinCut_eliminates_sorted",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 77,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.sortedSignatureMinCut_iff_finalRoot",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 217,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.sortedSignatureMinCut_to_beal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 126,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.sortedSignatureMinCut_to_finalRoot",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10SortedSignatureBridge.lean",
+      "line": 117,
+      "source_sha256": "4f98d272487ff251d073a8070f8265abfc6cb2786b51db7a067fed9d70bd91e7"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.structuralAllCertificate",
+      "axioms": [
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10StructuralAll.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10StructuralAll.lean",
+      "line": 17,
+      "source_sha256": "b71d7fc0a83902e692a80ee613e7f0ce464a42a93dd2974c948315f6b5bf7991"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalClosureCertificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "line": 38,
+      "source_sha256": "67f10d7405bc03c2a002c80cb20c6ae6eaa2a165e9ebf15cf13cdb773b3e0a0f"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalClosureTransition",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalClosureTransition.lean",
+      "line": 22,
+      "source_sha256": "67f10d7405bc03c2a002c80cb20c6ae6eaa2a165e9ebf15cf13cdb773b3e0a0f"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalCycleClosed",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "line": 49,
+      "source_sha256": "e01a60e45fba6a5d0b803c2fa6baf989851748cb7c52fa33704793a4739a5fbb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalInhabitantBehavior",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "line": 27,
+      "source_sha256": "f68d6e389dfc7fd4811a440a597d959da942b0af8d54fbf97bdb6e0d4ef9481d"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalInhabitantBehavior_minimal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalInhabitantBehavior.lean",
+      "line": 42,
+      "source_sha256": "f68d6e389dfc7fd4811a440a597d959da942b0af8d54fbf97bdb6e0d4ef9481d"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalOrbitCertificate",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "line": 64,
+      "source_sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminalTruncationCertificate",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "line": 52,
+      "source_sha256": "9cec6d77755a3ff5980896ba15090a209a4252cf51797ec3fe90b8a324f9d9c9"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_cycle",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalCycle.lean",
+      "line": 20,
+      "source_sha256": "e01a60e45fba6a5d0b803c2fa6baf989851748cb7c52fa33704793a4739a5fbb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_gap_eq_final_root",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "line": 11,
+      "source_sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_gap_eq_global_external",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "line": 19,
+      "source_sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_gap_eq_terminal_signature",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointGapFixedPoint.lean",
+      "line": 15,
+      "source_sha256": "68b3d585205971f11835f80edd9d6e929cac0652e8eeb80f44a68a08d0a087cb"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_global_fixed_point",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "line": 24,
+      "source_sha256": "9cec6d77755a3ff5980896ba15090a209a4252cf51797ec3fe90b8a324f9d9c9"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_meets_reverse",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "line": 39,
+      "source_sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_orbit_collapses",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalOrbit.lean",
+      "line": 47,
+      "source_sha256": "6d8d82c1d6c4dbc6413bd08b6babb6b70669b467bb4e89ad779bdd7cca021937"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.terminal_signature_fixed_point",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10TerminalFixedPoint.lean",
+      "line": 16,
+      "source_sha256": "9cec6d77755a3ff5980896ba15090a209a4252cf51797ec3fe90b8a324f9d9c9"
+    },
+    {
+      "declaration": "MCore.OpenMath.BealQ10.triple_mixed_words_pairwise_examples",
+      "axioms": [],
+      "reported_in": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/OpenMath/BealQ10EndpointCube3.lean",
+      "line": 82,
+      "source_sha256": "56ca72b798749013a9101f2ee4fb077e1bf7ba969b5a45c7d3c97d96e4db2c1b"
+    },
+    {
+      "declaration": "MCore.T0_beal_to_v0",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 12,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T10_beal_iff_reduced_frontier",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T10.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T10.lean",
+      "line": 104,
+      "source_sha256": "7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23"
+    },
+    {
+      "declaration": "MCore.T10_candidate_iff_reduced",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T10.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T10.lean",
+      "line": 95,
+      "source_sha256": "7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23"
+    },
+    {
+      "declaration": "MCore.T10_candidate_to_reduced",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T10.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T10.lean",
+      "line": 42,
+      "source_sha256": "7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23"
+    },
+    {
+      "declaration": "MCore.T10_pow_add",
+      "axioms": [
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T10.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T10.lean",
+      "line": 7,
+      "source_sha256": "7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23"
+    },
+    {
+      "declaration": "MCore.T10_pow_mul_outer",
+      "axioms": [
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T10.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T10.lean",
+      "line": 17,
+      "source_sha256": "7e63f4efcf0a4e379df608f489dff5b0524f3d7df1007eb7842a7e636b57ee23"
+    },
+    {
+      "declaration": "MCore.T11_ab_pair_forces_common",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 30,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T11_ac_pair_forces_common",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 51,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T11_bc_pair_forces_common",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 77,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T11_beal_iff_pairwise_frontier",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 161,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T11_candidate_iff_pairwise",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 154,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T11_dvd_pow_of_dvd",
+      "axioms": [
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 10,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T11_pairwise_of_primitive_equation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T11.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T11.lean",
+      "line": 108,
+      "source_sha256": "61c75714abb7b3dcf9713192cfd446f6c68b7e30d7a3812bb6a72318f0f66a81"
+    },
+    {
+      "declaration": "MCore.T1_v0_to_beal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 19,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T2_v2_collision",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 26,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T3_closes_beal",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 183,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T3_v0_iff_raw",
+      "axioms": [],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 39,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T4_from_T3",
+      "axioms": [],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 71,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T5_T3_iff_T4",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 119,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T5_T4_to_T3",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 112,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T5_commonDivisor_exists_stable",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 78,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T6_T4_iff_no_primitive",
+      "axioms": [],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 145,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T6_beal_iff_frontier",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/V012.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/V012.lean",
+      "line": 175,
+      "source_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188"
+    },
+    {
+      "declaration": "MCore.T7_exponent_reduction",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T7.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T7.lean",
+      "line": 32,
+      "source_sha256": "db8ce8fcc174871673448c6cedfdde4660e1ca7b7c19d5ebcc36221843482062"
+    },
+    {
+      "declaration": "MCore.T8_powered_primitive",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T8.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T8.lean",
+      "line": 15,
+      "source_sha256": "8f773d2d3b81c4380559dfeaea65d017445cb1c9a6db37ffa4a42ebba6caf2ce"
+    },
+    {
+      "declaration": "MCore.T8_transport_reduces_to_reflection",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T8.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T8.lean",
+      "line": 33,
+      "source_sha256": "8f773d2d3b81c4380559dfeaea65d017445cb1c9a6db37ffa4a42ebba6caf2ce"
+    },
+    {
+      "declaration": "MCore.T9_euclidKernel_proved",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T9.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T9.lean",
+      "line": 8,
+      "source_sha256": "201cd28cf4ac3be419308bdc54a6266879494ad57be8247e01f1d83d824a86c9"
+    },
+    {
+      "declaration": "MCore.T9_powered_primitive_unconditional",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T9.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T9.lean",
+      "line": 54,
+      "source_sha256": "201cd28cf4ac3be419308bdc54a6266879494ad57be8247e01f1d83d824a86c9"
+    },
+    {
+      "declaration": "MCore.T9_primePowerReflection_proved",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reported_in": "lean/MCore/T9.lean",
+      "terminal": false,
+      "source_path": "lean/MCore/T9.lean",
+      "line": 50,
+      "source_sha256": "201cd28cf4ac3be419308bdc54a6266879494ad57be8247e01f1d83d824a86c9"
+    }
+  ]
+}

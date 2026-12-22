@@ -1,0 +1,46 @@
+{
+  "schema": "ATK_MATERIAL_UNIFICATION_V2",
+  "problem": "BEAL",
+  "canonical_type": "CommonDivisorProducer := ∀ d : BealData, ∃ q : Nat, CommonDivisor q d.a d.b d.c",
+  "canonical_type_status": "TYPED_REDUCED_BY_KERNEL_EQUIVALENCE",
+  "standard_object_binding": "REPO_CANONICAL_BEALDATA",
+  "direct_probe": "probe/BealMaterialExpectedFailure.lean",
+  "direct_probe_expected": "FAIL_UNTIL_INHABITED",
+  "adversarial_fences": [
+    "COMMONPRIMEWITNESSCONTRACT_FIELD",
+    "ENDPOINT_EQUIVALENT_HYPOTHESIS",
+    "COMMONDIVISOR_ALIAS_WITHOUT_PRODUCTION"
+  ],
+  "dependency_closure": "REQUIRED",
+  "provenance": "REQUIRED",
+  "material_status": "OPEN_MATH",
+  "reuse_proved": [
+    "BealData",
+    "CommonDivisor",
+    "CommonPrime",
+    "PrimeDivisorProperty",
+    "commonPrime_to_commonDivisor",
+    "commonDivisor_to_commonPrime_of_primeDivisor",
+    "commonPrime_iff_commonDivisor",
+    "GCDSignature",
+    "triple-GCD equivalence",
+    "T3-T60 arithmetic/Frey/conductor/level-elimination family"
+  ],
+  "next_material_producer": [
+    "reuse genuine multiplicative reduction already proved for every odd bad prime",
+    "derive a genuine local conductor exponent from that same minimal/reduction data",
+    "derive exact global conductor and exact lowered level without assuming Beal/common-divisor endpoint",
+    "only then continue the modular contradiction route"
+  ],
+  "red_incorporation_policy": {
+    "RED_INFRA": "DISCARD_AFTER_FIX",
+    "RED_FALSIFIED_ROUTE": "PERMANENT_FENCE",
+    "RED_CONCRETE_LEMMA": "REUSE_PROVED",
+    "RED_STABLE_HOLE_REFINEMENT": "REPLACE_WITH_SMALLER_CANONICAL_TARGET"
+  },
+  "endpoint_equivalence_firewall": {
+    "rejected_as_progress": "MinimalBealInhabitant/CommonDivisorProducer",
+    "reason": "minimalBealInhabitant_iff_BealConjecture and bealConjecture_iff_commonDivisorProducer prove endpoint equivalence",
+    "counting_rule": "DO_NOT_COUNT_AS_PRODUCER_PROGRESS"
+  }
+}

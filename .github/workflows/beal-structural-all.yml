@@ -1,0 +1,104 @@
+name: BEAL Structural All Kernel
+
+on:
+  push:
+    branches:
+      - atk/beal-full-toolchain-20261006
+  workflow_dispatch:
+
+concurrency:
+  group: beal-unified-${{ github.ref }}
+  cancel-in-progress: true
+
+
+jobs:
+  structural-all:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache Lean packages and build artifacts
+        uses: actions/cache@v4
+        with:
+          path: |
+            .lake/packages
+            .lake/build
+          key: ${{ runner.os }}-beal-lean-${{ hashFiles('lean-toolchain', 'lakefile.toml') }}
+          restore-keys: |
+            ${{ runner.os }}-beal-lean-
+
+      - name: Install pinned Lean
+        uses: leanprover/lean-action@v1
+        with:
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: false
+
+      - name: Resolve pinned dependencies
+        run: |
+          set -euo pipefail
+          MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
+          test -d .lake/packages/mathlib
+
+      - name: Build structural aggregate
+        run: |
+          set -euo pipefail
+          lake build MCore.OpenMath.BealQ10StructuralAll
+
+      - name: Fail closed on project placeholders
+        run: |
+          set -euo pipefail
+          if grep -RInE '\b(sorry|admit)\b|^[[:space:]]*axiom[[:space:]]' lean/MCore/OpenMath/BealQ10DualEndpointState.lean lean/MCore/OpenMath/BealQ10EndpointLattice.lean lean/MCore/OpenMath/BealQ10EndpointCube3.lean lean/MCore/OpenMath/BealQ10TerminalCycle.lean lean/MCore/OpenMath/BealQ10StructuralAll.lean; then
+            exit 1
+          fi
+
+      - name: Audit structural axioms
+        run: |
+          set -euo pipefail
+          cat > StructuralAllAudit.lean <<'EOF'
+          import MCore.OpenMath.BealQ10StructuralAll
+          #print axioms MCore.OpenMath.BealQ10.structuralAllCertificate
+          #print axioms MCore.OpenMath.BealQ10.endpointLatticeCertificate
+          #print axioms MCore.OpenMath.BealQ10.endpointCube3Certificate
+          #print axioms MCore.OpenMath.BealQ10.dualEndpointState_iff_endpoint
+          #print axioms MCore.OpenMath.BealQ10.fullMaterial_iff_endpoint
+          #print axioms MCore.OpenMath.BealQ10.terminalCycleClosed
+          EOF
+          lake env lean StructuralAllAudit.lean 2>&1 | tee StructuralAllAudit.log
+          if grep -F 'sorryAx' StructuralAllAudit.log; then exit 1; fi
+
+
+      - name: Confirm structural aggregate does not synthesize endpoint
+        run: |
+          set -euo pipefail
+          cat > StructuralNoPromotion.lean <<'EOF'
+          import MCore.OpenMath.BealQ10StructuralAll
+          open MCore.OpenMath.BealQ10
+          example : Endpoint := by
+            exact structuralAllCertificate
+          EOF
+          if lake env lean StructuralNoPromotion.lean > StructuralNoPromotion.log 2>&1; then
+            echo "ERROR: structural certificate unexpectedly synthesized Endpoint"
+            cat StructuralNoPromotion.log
+            exit 1
+          fi
+          echo "Expected failure confirmed: structural aggregate does not synthesize Endpoint."
+
+      - name: Confirm structural aggregate does not synthesize material endpoint
+        run: |
+          set -euo pipefail
+          cat > StructuralNoPromotion.lean <<'EOF'
+          import MCore.OpenMath.BealQ10StructuralAll
+          open MCore.OpenMath.BealQ10
+          example : Endpoint := by
+            exact structuralAllCertificate.terminalCycle
+          EOF
+          if lake env lean StructuralNoPromotion.lean > StructuralNoPromotion.log 2>&1; then
+            cat StructuralNoPromotion.log
+            echo "ERROR: structural certificate unexpectedly synthesized Endpoint"
+            exit 1
+          fi
+          cat StructuralNoPromotion.log
+          echo "Expected failure confirmed: structural certificate does not synthesize Endpoint."
