@@ -1,0 +1,25 @@
+{
+  "schema": "mcore.exact-parameter.v1",
+  "source_base": "96b88cd67cbfcb4ace6ed83aa2f3f03da39e00eb",
+  "original_consumer": {
+    "name": "MCore.B01ConductorLevel.four_not_dvd",
+    "path": "lean/MCore/B01ConductorLevel.lean",
+    "blob": "ae6e532be33f686c30e9fc926931446ed4ea96cb",
+    "remaining": "hN : B01ConductorLevel d N"
+  },
+  "type": "MCore.IsPrime 2",
+  "producer": "MCore.RecoveredExact.isPrime_two",
+  "producer_file": "lean/MCore/RecoveredExact/PrimeTwo.lean",
+  "producer_blob": "8503eb1bc6c1f40419c347db7a254487a14e9447",
+  "import_blob": "1bd06babd269e9ccfa88c5eefbc0041bbfc88673",
+  "lean": "4.19.0 / 6caaee842e94",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "source_sha256": "a4ede7f7820f4c5714ec0b79bf3f1ed47102c03449ae5ad058b19f4361dbb793",
+  "compiled_sha256": "5cd66913b27d26bef7298af1023fbba4efb60e51c7571328db73f011f76b3924",
+  "log_sha256": "7723555adcfbbd8fa278ab631d5166dd4a04dc5c922dfcdc2ad9a7b9126bc830",
+  "scope": "Exact proof term of the original historical IsPrime 2 type, independently compiled with exact BealSpecification blob. Does not certify the conductor hypothesis or Beal conjecture. Consumer specialization not newly compiled."
+}
