@@ -21,5 +21,21 @@
   "source_sha256": "a4ede7f7820f4c5714ec0b79bf3f1ed47102c03449ae5ad058b19f4361dbb793",
   "compiled_sha256": "5cd66913b27d26bef7298af1023fbba4efb60e51c7571328db73f011f76b3924",
   "log_sha256": "7723555adcfbbd8fa278ab631d5166dd4a04dc5c922dfcdc2ad9a7b9126bc830",
-  "scope": "Exact proof term of the original historical IsPrime 2 type, independently compiled with exact BealSpecification blob. Does not certify the conductor hypothesis or Beal conjecture. Consumer specialization not newly compiled."
+  "scope": "Exact proof of IsPrime 2 and original consumer specialization compiled at the historical compatible source. The conductor-level witness hN remains a premise; no Beal solution claimed.",
+  "consumer_verified": {
+    "declaration": "MCore.B01ConductorLevel.four_not_dvd_proved",
+    "path": "lean/MCore/RecoveredExact/B01PrimeTwo.lean",
+    "blob": "cf1bbc974d6e33011d5f345f23968775b66db177",
+    "sha256": "936bcdc7123bb532f7d127855b4081391d3e8c255e7f1ac8b06ffce4b04089c1",
+    "type": "∀ {d : T59ResidualCandidate} {N : Nat}, B01ConductorLevel d N → ¬ 4 ∣ N",
+    "actual_application": "four_not_dvd hN MCore.RecoveredExact.isPrime_two",
+    "audit_exit": 0,
+    "build_target": "MCore.RecoveredExact.B01PrimeTwo",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "log_sha256": "5a736adc3ba33c1bd07fb3b11e9910f299b573b7f57af89410d5f37396481f92",
+    "olean_sha256": "702c2c470068f4817d8c1fd0aa5d8cf3e3e0b1ebe5572d1b0153521235e623d5"
+  }
 }
