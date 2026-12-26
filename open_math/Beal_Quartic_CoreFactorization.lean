@@ -1,3 +1,5 @@
+import Mathlib.Algebra.GCDMonoid.Nat
+import Mathlib.Data.Nat.GCD.Basic
 import MCore.BealEffective.ReducedFamilies
 
 namespace MCore
@@ -632,12 +634,40 @@ theorem pairSplitter_implies_tripleSplitter
     CoprimeTriplePowerSplitting := by
   intro A B C b e he hAB hAC hBC hpow
   have hA_BC : Nat.gcd A (B * C) = 1 :=
-    gcd_mul_eq_one_of_pairwise_gcd hAB hAC
+    Nat.Coprime.mul_right hAB hAC
   rcases hPair A (B * C) b e he hA_BC hpow with
     ⟨u, t, hA, hBCpow⟩
-  rcases hPair B C t e he hBC hBCpow with
+  rcases hPair B C t e he hBC hBCpow.symm with
     ⟨v, w, hB, hC⟩
   exact ⟨u, v, w, hA, hB, hC⟩
+
+
+theorem coprimePairPowerSplitting_exact :
+    ∀ A B b e : Nat,
+      0 < e →
+      Nat.gcd A B = 1 →
+      b ^ e = A * B →
+      ∃ u v : Nat, A = u ^ e ∧ B = v ^ e := by
+  intro A B b e _ hg heq
+  have h₁ : IsUnit (gcd A B) := by
+    rw [gcd_eq_nat_gcd, hg]
+    exact isUnit_one
+  have h₂ : IsUnit (gcd B A) := by
+    rw [gcd_eq_nat_gcd, Nat.gcd_comm B A, hg]
+    exact isUnit_one
+  obtain ⟨u, hu⟩ := exists_eq_pow_of_mul_eq_pow h₁ heq.symm
+  obtain ⟨v, hv⟩ := exists_eq_pow_of_mul_eq_pow h₂
+    (show B * A = b ^ e by rw [Nat.mul_comm B A, ← heq])
+  exact ⟨u, v, hu, hv⟩
+
+theorem coprimePairPowerSplitting_proved : CoprimePairPowerSplitting :=
+  coprimePairPowerSplitting_exact
+
+theorem coprimeTriplePowerSplitting_proved : CoprimeTriplePowerSplitting :=
+  pairSplitter_implies_tripleSplitter coprimePairPowerSplitting_proved
+
+#print axioms coprimePairPowerSplitting_proved
+#print axioms coprimeTriplePowerSplitting_proved
 
 
 /--
